@@ -68,10 +68,11 @@ export function Navbar() {
               <li key={item.href}>
                 <Link
                   href={item.href}
+                  aria-current={isActive ? "page" : undefined}
                   className={`text-sm font-medium transition-colors rounded-full px-2 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-pink ${
                     isActive
-                      ? "text-muted-pink font-semibold"
-                      : "text-text-main/80 hover:text-muted-pink"
+                      ? "bg-white text-text-main font-semibold shadow-sm ring-1 ring-muted-pink/20"
+                      : "text-text-main/80 hover:bg-pearl/70 hover:text-muted-pink"
                   }`}
                 >
                   {item.label}
@@ -127,7 +128,7 @@ export function Navbar() {
 
       {/* Dropdown Menu Mobile */}
       {mobileOpen && (
-        <div className="glass-surface absolute left-3 right-3 top-full mt-2 rounded-[28px] p-5 md:hidden">
+        <div className="absolute left-3 right-3 top-full mt-2 rounded-[28px] border border-muted-pink/15 bg-[#fff9fb] p-5 shadow-[0_16px_40px_rgba(80,40,60,0.18)] md:hidden">
           <ul className="flex flex-col gap-2">
             {navLinks.map((item) => {
               const isActive = pathname === item.href;
@@ -136,10 +137,11 @@ export function Navbar() {
                   <Link
                     href={item.href}
                     onClick={() => setMobileOpen(false)}
-                    className={`flex min-h-11 items-center rounded-full px-4 py-2.5 text-sm font-medium transition-colors ${
+                    aria-current={isActive ? "page" : undefined}
+                    className={`flex min-h-11 items-center rounded-full px-4 py-2.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-pink ${
                       isActive
-                        ? "bg-pearl text-muted-pink font-semibold"
-                        : "text-text-main hover:bg-white/60"
+                        ? "bg-white text-text-main font-semibold shadow-sm ring-1 ring-muted-pink/20"
+                        : "text-text-main hover:bg-pearl/70"
                     }`}
                   >
                     {item.label}
@@ -148,7 +150,7 @@ export function Navbar() {
               );
             })}
           </ul>
-          <div className="mt-4 pt-3 border-t border-white/50">
+          <div className="mt-4 border-t border-muted-pink/15 pt-3">
             <a
               href={SITE_CONFIG.tiktokShopUrl}
               target="_blank"

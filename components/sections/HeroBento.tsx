@@ -9,7 +9,7 @@ export function HeroBento() {
   return (
     <section
       id="beranda"
-      className="mx-auto w-full max-w-[1280px] px-3 pt-4 md:px-6 md:pt-6"
+      className="mx-auto w-full max-w-[1280px] px-3 pt-7 md:px-6 md:pt-7"
     >
       <div className="grid grid-cols-1 gap-3 md:gap-5 lg:grid-cols-12">
         {/* Kiri: Kartu foto model besar dengan kartu glass kecil di sudut bawah */}
