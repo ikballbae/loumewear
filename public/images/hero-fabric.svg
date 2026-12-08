@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF6F9"/>
+      <stop offset="55%" stop-color="#FFEBF2"/>
+      <stop offset="100%" stop-color="#F8D2E3"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <rect width="600" height="420" fill="url(#glow)"/>
+  <circle cx="468" cy="92" r="156" fill="#FFFFFF" fill-opacity="0.22"/>
+  <circle cx="120" cy="319" r="132" fill="#CA3F82" fill-opacity="0.12"/>
+  <path d="M 72 286 Q 300 235 528 302" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+  <text x="50%" y="48%" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="600" fill="#CA3F82">Detail Kain</text>
+  <text x="50%" y="54%" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#8C8C8C">Tekstur Lembut & Adem</text>
+</svg>

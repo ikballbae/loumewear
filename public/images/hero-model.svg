@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1080" viewBox="0 0 900 1080" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFEBF2"/>
+      <stop offset="55%" stop-color="#F7C8DC"/>
+      <stop offset="100%" stop-color="#EFAFCA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1080" fill="url(#bg)"/>
+  <rect width="900" height="1080" fill="url(#glow)"/>
+  <circle cx="702" cy="238" r="234" fill="#FFFFFF" fill-opacity="0.22"/>
+  <circle cx="180" cy="821" r="198" fill="#CA3F82" fill-opacity="0.12"/>
+  <path d="M 108 734 Q 450 605 792 778" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+  <text x="50%" y="48%" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="50" font-weight="600" fill="#CA3F82">Dea Pants</text>
+  <text x="50%" y="54%" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="27" font-weight="500" fill="#8C8C8C">Hero Lookbook Placeholder</text>
+</svg>

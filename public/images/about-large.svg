@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="800" viewBox="0 0 960 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFEBF2"/>
+      <stop offset="55%" stop-color="#F7C8DC"/>
+      <stop offset="100%" stop-color="#EFAFCA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="800" fill="url(#bg)"/>
+  <rect width="960" height="800" fill="url(#glow)"/>
+  <circle cx="749" cy="176" r="250" fill="#FFFFFF" fill-opacity="0.22"/>
+  <circle cx="192" cy="608" r="211" fill="#CA3F82" fill-opacity="0.12"/>
+  <path d="M 115 544 Q 480 448 845 576" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+  <text x="50%" y="48%" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="600" fill="#CA3F82">Loume Wear</text>
+  <text x="50%" y="54%" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="500" fill="#8C8C8C">Effortless Style for Soft Souls</text>
+</svg>

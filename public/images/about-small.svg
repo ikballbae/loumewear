@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="560" viewBox="0 0 500 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="500" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF6F9"/>
+      <stop offset="55%" stop-color="#FFEBF2"/>
+      <stop offset="100%" stop-color="#F8D2E3"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="560" fill="url(#bg)"/>
+  <rect width="500" height="560" fill="url(#glow)"/>
+  <circle cx="390" cy="123" r="130" fill="#FFFFFF" fill-opacity="0.22"/>
+  <circle cx="100" cy="426" r="110" fill="#CA3F82" fill-opacity="0.12"/>
+  <path d="M 60 381 Q 250 314 440 403" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+  <text x="50%" y="48%" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="600" fill="#CA3F82">Daily Silhouettes</text>
+  <text x="50%" y="54%" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#8C8C8C">Detail Potongan Rapi</text>
+</svg>
