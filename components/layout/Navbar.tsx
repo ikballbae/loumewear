@@ -71,8 +71,8 @@ export function Navbar() {
                   aria-current={isActive ? "page" : undefined}
                   className={`text-sm font-medium transition-colors rounded-full px-2 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-pink ${
                     isActive
-                      ? "bg-white text-text-main font-semibold shadow-sm ring-1 ring-muted-pink/20"
-                      : "text-text-main/80 hover:bg-pearl/70 hover:text-muted-pink"
+                      ? "bg-white text-muted-pink font-semibold shadow-sm ring-1 ring-muted-pink/25"
+                      : "text-muted-pink/90 hover:bg-pearl/70 hover:text-muted-pink"
                   }`}
                 >
                   {item.label}
@@ -92,7 +92,7 @@ export function Navbar() {
             }}
             aria-label="Cari produk"
             aria-expanded={searchOpen}
-            className="flex h-11 w-11 items-center justify-center rounded-full text-text-main transition-colors hover:bg-pearl/80 hover:text-muted-pink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-pink"
+            className="flex h-11 w-11 items-center justify-center rounded-full text-muted-pink transition-colors hover:bg-pearl/80 hover:text-muted-pink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-pink"
           >
             <MagnifyingGlassIcon className="pointer-events-none h-[18px] w-[18px]" />
           </button>
@@ -115,7 +115,7 @@ export function Navbar() {
             }}
             aria-label={mobileOpen ? "Tutup menu" : "Buka menu"}
             aria-expanded={mobileOpen}
-            className="flex h-11 w-11 items-center justify-center rounded-full text-text-main transition-colors hover:bg-pearl/80 md:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-pink"
+            className="flex h-11 w-11 items-center justify-center rounded-full text-muted-pink transition-colors hover:bg-pearl/80 md:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-pink"
           >
             {mobileOpen ? (
               <XMarkIcon className="pointer-events-none h-5 w-5" />
@@ -140,8 +140,8 @@ export function Navbar() {
                     aria-current={isActive ? "page" : undefined}
                     className={`flex min-h-11 items-center rounded-full px-4 py-2.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-pink ${
                       isActive
-                        ? "bg-white text-text-main font-semibold shadow-sm ring-1 ring-muted-pink/20"
-                        : "text-text-main hover:bg-pearl/70"
+                        ? "bg-white text-muted-pink font-semibold shadow-sm ring-1 ring-muted-pink/25"
+                        : "text-muted-pink/90 hover:bg-pearl/70 hover:text-muted-pink"
                     }`}
                   >
                     {item.label}
