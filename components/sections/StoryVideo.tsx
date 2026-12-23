@@ -21,10 +21,9 @@ export function StoryVideo() {
         <Reveal className="mx-auto w-full max-w-[300px] shrink-0 md:mx-0 md:w-[260px] lg:w-[280px]">
           <div className="group relative aspect-[9/15] w-full overflow-hidden rounded-[28px] md:rounded-[36px] bg-surface">
             <Image
-              src="/images/video1.webp"
+              src="/images/video1-poster.jpg"
               alt="Video lookbook cerita Loume Wear"
               fill
-              unoptimized
               sizes="(max-width: 768px) 300px, 280px"
               className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
             />
@@ -75,45 +74,44 @@ export function StoryVideo() {
           onClick={() => setVideoModalOpen(false)}
         >
           <div
-            className="relative w-full max-w-lg rounded-[32px] bg-white p-6 md:p-8 shadow-2xl"
+            className="relative w-full max-w-sm rounded-[32px] bg-white p-4 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <button
               type="button"
               onClick={() => setVideoModalOpen(false)}
               aria-label="Tutup modal video"
-              className="absolute top-4 right-4 flex h-9 w-9 items-center justify-center rounded-full bg-surface text-text-main hover:bg-pearl"
+              className="absolute top-6 right-6 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-text-main shadow-sm backdrop-blur-sm hover:bg-pearl"
             >
               <XMarkIcon className="h-4 w-4" />
             </button>
-            <p className="text-xs font-semibold uppercase tracking-wider text-muted-pink">
-              Lookbook Preview
-            </p>
-            <h3 className="mt-1 text-xl font-bold text-text-main">
-              Behind the Collection — Loume Wear
-            </h3>
-            <p className="mt-2 text-sm leading-relaxed text-text-soft">
-              Video lookbook penuh segera hadir. Sementara ini, kamu bisa
-              melihat detail pemakaian dan styling harian langsung di akun resmi
-              TikTok &amp; Instagram kami.
-            </p>
-            <div className="mt-6 flex flex-wrap gap-3">
+            <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[24px] bg-surface">
+              <Image
+                src="/images/video1.webp"
+                alt="Video lookbook cerita Loume Wear"
+                fill
+                unoptimized
+                sizes="360px"
+                className="object-cover"
+              />
+            </div>
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-2 px-1">
+              <div>
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-muted-pink">
+                  Cerita Loume
+                </p>
+                <p className="text-sm font-bold text-text-main">
+                  Behind the Collection
+                </p>
+              </div>
               <a
                 href={SITE_CONFIG.tiktokShopUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-full bg-muted-pink px-5 py-2.5 text-sm font-semibold text-white hover:brightness-105"
+                className="inline-flex items-center gap-1 rounded-full bg-muted-pink px-4 py-2 text-xs font-semibold text-white hover:brightness-105"
               >
-                <span>Lihat di TikTok Shop</span>
-                <ArrowUpRightIcon className="h-4 w-4" />
-              </a>
-              <a
-                href={SITE_CONFIG.instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-full border border-muted-pink/35 px-5 py-2.5 text-sm font-semibold text-muted-pink hover:bg-pearl"
-              >
-                <span>Instagram {SITE_CONFIG.brandHandle}</span>
+                <span>TikTok Shop</span>
+                <ArrowUpRightIcon className="h-3.5 w-3.5" />
               </a>
             </div>
           </div>
