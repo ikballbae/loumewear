@@ -5,11 +5,11 @@ import { SITE_CONFIG } from "@/lib/config";
 export function Footer() {
   return (
     <footer className="mx-auto w-full max-w-[1280px] px-3 pt-4 pb-6 md:px-6 md:pt-5 md:pb-10">
-      <div className="bg-pink-pearl-gradient relative overflow-hidden rounded-[28px] md:rounded-[36px] p-7 md:p-10 lg:p-12">
-        <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
+      <div className="bg-pink-pearl-gradient relative overflow-hidden rounded-[28px] p-6 sm:rounded-[36px] sm:p-7 md:p-10 lg:p-12">
+        <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4 sm:gap-8">
           {/* Kolom 1: Shop */}
-          <div>
-            <h3 className="text-lg font-semibold text-white">Shop</h3>
+          <div className="min-w-0">
+            <h3 className="text-base font-semibold text-white sm:text-lg">Shop</h3>
             <ul className="mt-3.5 space-y-2 text-sm text-white/90">
               <li>
                 <Link href="/koleksi" className="hover:text-white hover:underline">
@@ -35,8 +35,8 @@ export function Footer() {
           </div>
 
           {/* Kolom 2: Tentang Loume */}
-          <div>
-            <h3 className="text-lg font-semibold text-white">Tentang Loume</h3>
+          <div className="min-w-0">
+            <h3 className="text-base font-semibold text-white sm:text-lg">Tentang Loume</h3>
             <ul className="mt-3.5 space-y-2 text-sm text-white/90">
               <li>
                 <Link href="/tentang" className="hover:text-white hover:underline">
@@ -62,8 +62,8 @@ export function Footer() {
           </div>
 
           {/* Kolom 3: Social */}
-          <div>
-            <h3 className="text-lg font-semibold text-white">Social</h3>
+          <div className="min-w-0">
+            <h3 className="text-base font-semibold text-white sm:text-lg">Social</h3>
             <ul className="mt-3.5 space-y-2 text-sm text-white/90">
               <li>
                 <a
@@ -89,11 +89,11 @@ export function Footer() {
           </div>
 
           {/* Kolom 4: Kontak */}
-          <div>
-            <h3 className="text-lg font-semibold text-white">Kontak</h3>
+          <div className="min-w-0">
+            <h3 className="text-base font-semibold text-white sm:text-lg">Kontak</h3>
             <ul className="mt-3.5 space-y-2 text-sm text-white/90">
               <li>
-                <a href={`mailto:${SITE_CONFIG.email}`} className="hover:text-white hover:underline">
+                <a href={`mailto:${SITE_CONFIG.email}`} className="break-words hover:text-white hover:underline">
                   {SITE_CONFIG.email}
                 </a>
               </li>

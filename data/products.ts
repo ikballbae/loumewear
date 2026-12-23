@@ -35,6 +35,21 @@ export const products: Product[] = [
     isBestSeller: true,
   },
   {
+    id: "etta-pants",
+    slug: "etta-pants",
+    nama: "Etta Pants",
+    subjudul: "Celana Baggy Wide Leg",
+    kategori: "Celana",
+    harga: 64500,
+    hargaCoret: 108000,
+    diskon: "-40%",
+    gambar: "/images/etta-pants.svg",
+    deskripsi:
+      "Wide leg pants berpotongan longgar yang ringan dan flowy, memberikan kesan effortless sejak langkah pertama.",
+    linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
+    isNewArrival: true,
+  },
+  {
     id: "dea-pants",
     slug: "dea-pants",
     nama: "Dea Pants",
@@ -48,21 +63,6 @@ export const products: Product[] = [
       "Celana panjang highwaist berpotongan rapi dengan pinggang nyaman, pas dipadukan dengan atasan kasual maupun kemeja kerja.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
     isBestSeller: true,
-    isNewArrival: true,
-  },
-  {
-    id: "etta-pants",
-    slug: "etta-pants",
-    nama: "Etta Pants",
-    subjudul: "Celana Baggy Wide Leg",
-    kategori: "Celana",
-    harga: 64500,
-    hargaCoret: 108000,
-    diskon: "-40%",
-    gambar: "/images/etta-pants.svg",
-    deskripsi:
-      "Wide leg pants berpotongan longgar yang ringan dan flowy, memberikan kesan effortless sejak langkah pertama.",
-    linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
     isNewArrival: true,
   },
   {
@@ -104,7 +104,7 @@ export const products: Product[] = [
     harga: 64500,
     hargaCoret: 121000,
     diskon: "-47%",
-    gambar: "/images/stripe-kemeja.svg",
+    gambar: "/images/stripe.jpeg",
     deskripsi:
       "Kemeja motif garis halus berpotongan fitted yang rapi, mudah di-tuck in ke celana maupun rok favoritmu.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
@@ -119,7 +119,7 @@ export const products: Product[] = [
     harga: 64500,
     hargaCoret: 108000,
     diskon: "-40%",
-    gambar: "/images/knit-long.svg",
+    gambar: "/images/knitlong.jpeg",
     deskripsi:
       "Celana knit panjang bertekstur lembut dan elastis, teman paling nyaman untuk hari santai maupun perjalanan.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
@@ -133,7 +133,7 @@ export const products: Product[] = [
     harga: 64500,
     hargaCoret: 124000,
     diskon: "-48%",
-    gambar: "/images/scuba-cutbray-pants.svg",
+    gambar: "/images/scubacutbray.jpeg",
     deskripsi:
       "Celana scuba berpotongan cutbray halus yang memberi efek kaki lebih jenjang dan tidak mudah kusut.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,

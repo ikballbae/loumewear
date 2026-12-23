@@ -16,22 +16,23 @@ export function StoryVideo() {
 
   return (
     <section className="mx-auto w-full max-w-[1280px] px-3 pt-4 md:px-6 md:pt-5">
-      <div className="grid grid-cols-1 gap-3 md:gap-5 lg:grid-cols-12">
-        {/* Kiri: Kartu video/foto dengan tombol "Putar Video" glass */}
-        <Reveal className="lg:col-span-6">
-          <div className="group relative aspect-[16/10] lg:aspect-auto lg:h-full min-h-[280px] w-full overflow-hidden rounded-[28px] md:rounded-[36px] bg-surface">
+      <div className="flex flex-col gap-3 md:flex-row md:items-stretch md:gap-5">
+        {/* Kiri: Kartu video/foto potret dengan tombol "Putar Video" glass */}
+        <Reveal className="mx-auto w-full max-w-[300px] shrink-0 md:mx-0 md:w-[260px] lg:w-[280px]">
+          <div className="group relative aspect-[9/15] w-full overflow-hidden rounded-[28px] md:rounded-[36px] bg-surface">
             <Image
-              src="/images/story-video.svg"
+              src="/images/video1.webp"
               alt="Video lookbook cerita Loume Wear"
               fill
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+              unoptimized
+              sizes="(max-width: 768px) 300px, 280px"
+              className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
             />
 
             <button
               type="button"
               onClick={() => setVideoModalOpen(true)}
-              className="glass-photo-overlay absolute bottom-4 left-4 md:bottom-6 md:left-6 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:brightness-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="glass-photo-overlay absolute bottom-4 left-4 right-4 inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:brightness-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               <PlayIcon className="h-4 w-4 text-white" />
               <span>Putar Video</span>
@@ -42,12 +43,12 @@ export function StoryVideo() {
         {/* Kanan: Kartu cerita brand dengan tombol Muted Pink */}
         <Reveal
           delay={0.08}
-          className="flex flex-col justify-end rounded-[28px] md:rounded-[36px] bg-surface p-7 md:p-10 lg:col-span-6 lg:min-h-[340px]"
+          className="flex flex-1 flex-col justify-center rounded-[28px] md:rounded-[36px] bg-surface p-7 md:p-10 lg:p-14"
         >
           <h2 className="text-[clamp(1.65rem,2.6vw,2.25rem)] font-bold tracking-[-0.02em] text-muted-pink">
             Cerita Kami
           </h2>
-          <p className="mt-3 text-sm md:text-[15px] leading-relaxed text-text-soft">
+          <p className="mt-3 max-w-xl text-sm md:text-[15px] leading-relaxed text-text-soft">
             Berawal dari keinginan menghadirkan celana dan rok harian yang tidak
             pernah terasa berlebihan, Loume Wear merancang setiap koleksi
             dengan bahan yang jatuh lembut, jahitan rapi, dan potongan yang

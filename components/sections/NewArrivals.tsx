@@ -4,11 +4,12 @@ import { ProductCard } from "@/components/ui/ProductCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 
-const gridProducts = products
-  .filter((p) => p.isNewArrival)
-  .slice(0, 4);
+const featuredNewArrival =
+  products.find((p) => p.id === "dea-pants") ?? products[2]; // Dea Pants
 
-const featuredNewArrival = products[2]; // Etta Pants
+const gridProducts = products
+  .filter((p) => p.isNewArrival && p.id !== featuredNewArrival.id)
+  .slice(0, 4);
 
 export function NewArrivals() {
   return (
@@ -40,11 +41,11 @@ export function NewArrivals() {
             className="group relative block h-[420px] sm:h-[480px] lg:h-full lg:min-h-[540px] w-full overflow-hidden rounded-[28px] md:rounded-[36px] bg-pearl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-pink focus-visible:ring-offset-2"
           >
             <Image
-              src="/images/new-arrivals-featured.svg"
+              src={featuredNewArrival.gambar}
               alt={`${featuredNewArrival.nama} - ${featuredNewArrival.subjudul}`}
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+              className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
             />
 
             <div className="glass-photo-overlay absolute bottom-4 left-4 right-4 sm:right-auto sm:min-w-[240px] rounded-[24px] p-4 md:p-5 transition-transform duration-300 group-hover:-translate-y-0.5">

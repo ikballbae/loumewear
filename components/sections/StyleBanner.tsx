@@ -23,20 +23,20 @@ export function StyleBanner() {
           <div className="grid grid-cols-12 gap-3 md:gap-4 lg:col-span-6">
             <div className="group relative col-span-5 aspect-[3/4] overflow-hidden rounded-[22px] md:rounded-[28px] bg-white/40">
               <Image
-                src="/images/banner-look-1.svg"
+                src="/images/look1.jpeg"
                 alt="Inspirasi gaya kerja dan santai Loume Wear"
                 fill
                 sizes="(max-width: 1024px) 40vw, 20vw"
-                className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+                className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.04]"
               />
             </div>
             <div className="group relative col-span-7 aspect-[4/3.6] overflow-hidden rounded-[22px] md:rounded-[28px] bg-white/40">
               <Image
-                src="/images/banner-look-2.svg"
+                src="/images/look2.jpeg"
                 alt="Palet warna lembut koleksi Loume Wear"
                 fill
                 sizes="(max-width: 1024px) 55vw, 28vw"
-                className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+                className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.04]"
               />
             </div>
           </div>

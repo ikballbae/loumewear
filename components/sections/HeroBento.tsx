@@ -4,7 +4,8 @@ import { formatRupiah, products } from "@/data/products";
 import { Reveal } from "@/components/ui/Reveal";
 
 export function HeroBento() {
-  const featuredHeroProduct = products[1]; // Dea Pants
+  const featuredHeroProduct =
+    products.find((p) => p.id === "dea-pants") ?? products[2]; // Dea Pants
 
   return (
     <section
