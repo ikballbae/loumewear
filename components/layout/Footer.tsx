@@ -93,8 +93,13 @@ export function Footer() {
             <h3 className="text-base font-semibold text-white sm:text-lg">Kontak</h3>
             <ul className="mt-3.5 space-y-2 text-sm text-white/90">
               <li>
-                <a href={`mailto:${SITE_CONFIG.email}`} className="break-words hover:text-white hover:underline">
-                  {SITE_CONFIG.email}
+                <a
+                  href={SITE_CONFIG.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="break-words hover:text-white hover:underline"
+                >
+                  {SITE_CONFIG.whatsapp}
                 </a>
               </li>
               <li>{SITE_CONFIG.location}</li>

@@ -8,6 +8,7 @@ export const SITE_CONFIG = {
   tiktokShopUrl: "https://www.tiktok.com/@loume.wear",
   instagramUrl: "https://www.instagram.com/loume.wear",
   email: "halo@loumewear.id",
-  whatsapp: "+62 812-0000-0000",
+  whatsapp: "+62 813-2873-360",
+  whatsappUrl: "https://wa.me/628132873360",
   location: "Pekalongan, Indonesia",
 } as const;
