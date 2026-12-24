@@ -33,9 +33,9 @@ export function KenaliLoume() {
             Loume
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-text-soft">
-            Loume Wear hadir dengan potongan celana, rok, dan kemeja yang
-            dirancang untuk menemani rutinitas harianmu—lembut di kulit, rapi
-            dipandang, dan mudah dipadukan dari pagi hingga malam.
+            Loume Wear membuat celana, rok, dan kemeja untuk dipakai setiap
+            hari. Bahannya nyaman, potongannya rapi, dan mudah dipadukan dengan
+            pakaian yang sudah kamu punya.
           </p>
           <div className="mt-6">
             <Link

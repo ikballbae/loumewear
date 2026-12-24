@@ -13,9 +13,8 @@ export function StyleBanner() {
               Terbaikmu
             </h2>
             <p className="mt-3 max-w-md text-sm md:text-[15px] leading-relaxed text-white/95">
-              Dari siluet wide leg yang santai hingga rok midi yang manis,
-              setiap potongan Loume dirancang agar kamu bebas berekspresi dengan
-              warna-warna lembut yang tak lekang waktu.
+              Mulai dari celana wide leg sampai rok midi, pilihan model dan
+              warnanya mudah kamu padukan untuk gaya kerja maupun santai.
             </p>
           </div>
 

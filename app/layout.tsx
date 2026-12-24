@@ -19,12 +19,15 @@ const libreBaskerville = Libre_Baskerville({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "https://loumewear.id"
+  ),
   title: {
-    default: `${SITE_CONFIG.brandName} — ${SITE_CONFIG.tagline}`,
+    default: `${SITE_CONFIG.brandName} | ${SITE_CONFIG.tagline}`,
     template: `%s | ${SITE_CONFIG.brandName}`,
   },
   description:
-    "Loume Wear menghadirkan koleksi celana, rok, dan kemeja wanita dengan potongan bersih, lembut, dan timeless untuk gaya harian yang effortless.",
+    "Loume Wear menyediakan celana, rok, dan atasan wanita dengan potongan rapi, bahan nyaman, dan warna yang mudah dipadukan untuk aktivitas harian.",
   keywords: [
     "Loume Wear",
     "celana wanita highwaist",
@@ -34,11 +37,23 @@ export const metadata: Metadata = {
     "culotte wanita",
   ],
   openGraph: {
-    title: `${SITE_CONFIG.brandName} — ${SITE_CONFIG.tagline}`,
+    title: `${SITE_CONFIG.brandName} | ${SITE_CONFIG.tagline}`,
     description: SITE_CONFIG.description,
     type: "website",
     locale: "id_ID",
     siteName: SITE_CONFIG.brandName,
+    images: [
+      {
+        url: "/images/hero-dea.jpeg",
+        alt: "Koleksi harian Loume Wear",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${SITE_CONFIG.brandName} | ${SITE_CONFIG.tagline}`,
+    description: SITE_CONFIG.description,
+    images: ["/images/hero-dea.jpeg"],
   },
   other: {
     google: "notranslate",

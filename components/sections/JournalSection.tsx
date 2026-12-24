@@ -23,7 +23,7 @@ export function JournalSection() {
           <article className="grid grid-cols-1 gap-3 md:gap-5 lg:grid-cols-12">
             <div className="group relative aspect-[16/10] lg:aspect-auto lg:min-h-[330px] overflow-hidden rounded-[28px] md:rounded-[34px] bg-pearl lg:col-span-7">
               <Image
-                src={featured.gambar ?? "/images/journal-styling.svg"}
+                src={featured.gambar ?? "/images/look1.jpeg"}
                 alt={featured.judul}
                 fill
                 sizes="(max-width: 1024px) 100vw, 58vw"
@@ -46,7 +46,7 @@ export function JournalSection() {
 
               <div className="mt-6 flex justify-end">
                 <Link
-                  href="/journal"
+                  href={`/journal#${featured.id}`}
                   aria-label={`Baca artikel ${featured.judul}`}
                   className="flex h-10 w-10 items-center justify-center rounded-full bg-muted-pink text-white transition-transform duration-200 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-pink focus-visible:ring-offset-2"
                 >
@@ -76,7 +76,7 @@ export function JournalSection() {
 
               <div className="mt-6 flex justify-end">
                 <Link
-                  href="/journal"
+                  href={`/journal#${second.id}`}
                   aria-label={`Baca artikel ${second.judul}`}
                   className="flex h-10 w-10 items-center justify-center rounded-full bg-muted-pink text-white transition-transform duration-200 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-pink focus-visible:ring-offset-2"
                 >
@@ -103,7 +103,7 @@ export function JournalSection() {
 
               <div className="mt-6 flex justify-end">
                 <Link
-                  href="/journal"
+                  href={`/journal#${third.id}`}
                   aria-label={`Baca artikel ${third.judul}`}
                   className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-muted-pink transition-transform duration-200 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-pink-pearl"
                 >

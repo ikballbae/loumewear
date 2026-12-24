@@ -30,7 +30,7 @@ export const products: Product[] = [
     diskon: "-48%",
     gambar: "/images/audy-skirt-black.jpeg",
     deskripsi:
-      "Rok midi potongan A-line yang jatuh lembut dan memberi siluet jenjang tanpa terasa kaku untuk aktivitas seharian.",
+      "Rok midi potongan A-line yang ringan, tidak kaku, dan bikin tampilan terlihat lebih jenjang untuk dipakai seharian.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
     isBestSeller: true,
   },
@@ -45,7 +45,7 @@ export const products: Product[] = [
     diskon: "-56%",
     gambar: "/images/blouse.webp",
     deskripsi:
-      "Blouse atasan batwing lengan balon berbahan rayon premium dengan kerah shanghai, leher kerut, dan perut karet yang nyaman.",
+      "Blouse lengan balon bahan rayon yang adem, dengan kerah shanghai, leher kerut, dan bagian perut berkaret.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
     isNewArrival: true,
   },
@@ -60,7 +60,7 @@ export const products: Product[] = [
     diskon: "-51%",
     gambar: "/images/deapants.jpeg",
     deskripsi:
-      "Celana panjang highwaist berpotongan rapi dengan pinggang nyaman, pas dipadukan dengan atasan kasual maupun kemeja kerja.",
+      "Celana panjang highwaist yang rapi di pinggang, cocok dipakai dengan kaos santai maupun kemeja kerja.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
     isBestSeller: true,
     isNewArrival: true,
@@ -76,7 +76,7 @@ export const products: Product[] = [
     diskon: "-40%",
     gambar: "/images/oro-pants.svg",
     deskripsi:
-      "Kulot highwaist dengan lipatan depan yang halus, tetap adem dipakai dari pagi sampai sore.",
+      "Kulot highwaist dengan lipatan depan rapi dan bahan yang adem dipakai seharian.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
   },
   {
@@ -90,7 +90,7 @@ export const products: Product[] = [
     diskon: "-9%",
     gambar: "/images/mermaidskirt.jpeg",
     deskripsi:
-      "Rok highwaist dengan flare lembut di bagian bawah yang mengikuti gerak tubuh secara anggun.",
+      "Rok highwaist yang melebar di bagian bawah, ringan dan enak dipakai jalan.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
     isBestSeller: true,
     isNewArrival: true,
@@ -106,7 +106,7 @@ export const products: Product[] = [
     diskon: "-47%",
     gambar: "/images/stripe.jpeg",
     deskripsi:
-      "Kemeja motif garis halus berpotongan fitted yang rapi, mudah di-tuck in ke celana maupun rok favoritmu.",
+      "Kemeja motif garis halus berpotongan pas badan yang rapi, mudah dimasukkan ke celana maupun rok favoritmu.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
     isNewArrival: true,
   },
@@ -121,7 +121,7 @@ export const products: Product[] = [
     diskon: "-40%",
     gambar: "/images/knitlong.jpeg",
     deskripsi:
-      "Celana knit panjang bertekstur lembut dan elastis, teman paling nyaman untuk hari santai maupun perjalanan.",
+      "Celana knit panjang yang lembut dan melar, pas untuk santai maupun jalan-jalan.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
   },
   {
@@ -135,7 +135,7 @@ export const products: Product[] = [
     diskon: "-48%",
     gambar: "/images/scubacutbray.jpeg",
     deskripsi:
-      "Celana scuba berpotongan cutbray halus yang memberi efek kaki lebih jenjang dan tidak mudah kusut.",
+      "Celana scuba model cutbray yang bikin kaki terlihat lebih jenjang dan tidak gampang kusut.",
     linkTikTokShop: SITE_CONFIG.tiktokShopUrl,
     isNewArrival: true,
   },

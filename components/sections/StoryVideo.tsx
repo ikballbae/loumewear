@@ -48,10 +48,10 @@ export function StoryVideo() {
             Cerita Kami
           </h2>
           <p className="mt-3 max-w-xl text-sm md:text-[15px] leading-relaxed text-text-soft">
-            Berawal dari keinginan menghadirkan celana dan rok harian yang tidak
-            pernah terasa berlebihan, Loume Wear merancang setiap koleksi
-            dengan bahan yang jatuh lembut, jahitan rapi, dan potongan yang
-            ramah untuk berbagai bentuk tubuh perempuan Indonesia.
+            Berawal dari keinginan membuat celana dan rok harian yang tidak
+            berlebihan, Loume Wear merancang setiap koleksi dengan bahan yang
+            lembut dan adem, jahitan rapi, serta potongan yang pas untuk
+            berbagai bentuk tubuh.
           </p>
           <div className="mt-6">
             <Link
